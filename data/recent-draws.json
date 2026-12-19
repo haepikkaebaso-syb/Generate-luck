@@ -153,6 +153,21 @@
       "bonus": 23,
       "firstPrizeWinners": 20,
       "firstPrizePerWinner": 1465062394
+    },
+    {
+      "round": 1255,
+      "date": "2026-12-19",
+      "numbers": [
+        4,
+        14,
+        16,
+        23,
+        31,
+        45
+      ],
+      "bonus": 27,
+      "firstPrizeWinners": 14,
+      "firstPrizePerWinner": 2038660849
     }
   ]
 }
